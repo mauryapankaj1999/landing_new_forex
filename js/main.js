@@ -351,7 +351,6 @@ console.log('[DEBUG] main.js v4 loaded');
   var SHEET_URL =
     'https://script.google.com/macros/s/AKfycbzp2eOR1x_cIs_Vp5tqOB7J0ADZ7r-mIViRPl9vqCCU2amywjo1bhtkTlwNyix5spYEkQ/exec';
 
-  // Data isi tab me jayega (Apps Script me ALLOWED_SHEETS me hona chahiye)
   var SHEET_TAB = 'Forex';
 
   var AUTO_OPEN_DELAY = 3000;
