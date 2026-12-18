@@ -630,24 +630,35 @@ console.log('[DEBUG] main.js v4 loaded');
     console.log('[UTM DEBUG] Current page URL:', window.location.href);
     console.log('[UTM DEBUG] Parsed parameters:', Object.fromEntries(params.entries()));
 
-    var trackingFields = [
-      'utm_source',
-      'utm_medium',
-      'utm_campaign',
-      'utm_content',
-      'utm_term',
-      'ad_name',
-      'adset_name',
-      'campaign_id',
-      'adset_id',
-      'ad_id',
-      'fbclid',
-      'utm_id'
-    ];
+    // var trackingFields = [
+    //   'utm_source',
+    //   'utm_medium',
+    //   'utm_campaign',
+    //   'utm_content',
+    //   'utm_term',
+    //   'ad_name',
+    //   'adset_name',
+    //   'campaign_id',
+    //   'adset_id',
+    //   'ad_id',
+    //   'fbclid',
+    //   'utm_id'
+    // ];
 
-    trackingFields.forEach(function (key) {
-      data.append(key, params.get(key) || '');
-    });
+    var trackingFields = [
+  'utm_source',
+  'utm_medium',
+  'utm_campaign',
+  'utm_content',
+  'utm_term',
+  'campaign_id',
+  'adset_id',
+  'ad_id',
+  'fbclid',
+  'utm_id'
+];
+data.append('adset_name', params.get('adset_name') || params.get('adset name') || '');
+data.append('ad_name', params.get('ad_name') || params.get('ad name') || '');
 
     data.append('name', form.elements.namedItem('name').value.trim());
     data.append('phone', form.elements.namedItem('phone').value.trim());
